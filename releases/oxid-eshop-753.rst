@@ -1,7 +1,7 @@
 OXID eShop Compilation 7.5.3
 ============================
 
-Veröffentlichungsdatum: TBD
+Veröffentlichungsdatum: 01.12.2026
 
 Optimierungen & Fehlerbehebungen
 --------------------------------
