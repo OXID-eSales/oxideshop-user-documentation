@@ -1,7 +1,7 @@
 OXID eShop Compilation 7.4.6
 ============================
 
-Release date: TBD
+Release date: December 1, 2026
 
 
 Improvements & Bug Fixes
