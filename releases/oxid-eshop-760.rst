@@ -233,6 +233,7 @@ Kompatible OXID Erweiterungen
 * OXAPI GraphQL Base Modul 14.0: `Dokumentation [en] <https://docs.oxid-esales.com/interfaces/graphql/en/14.0/>`_
 * OXAPI GraphQL Configuration Access Modul 4.1: `Dokumentation [en] <https://docs.oxid-esales.com/interfaces/graphql/en/14.0/>`_
 * OXAPI GraphQL Storefront Modul 6.0: `Dokumentation [en] <https://docs.oxid-esales.com/interfaces/graphql/en/14.0/>`_
+* OXAPI GraphQL Storefront Administration Modul 5.0: `Dokumentation [en] <https://docs.oxid-esales.com/interfaces/graphql/en/14.0/>`_
 * OXAPI GraphQL Orders Information Modul 2.3: `Dokumentation [en] <https://docs.oxid-esales.com/interfaces/graphql/en/14.0/>`_
 * OXID ERP Schnittstelle 4.5: `Dokumentation [en] (passwortgeschützt) <https://docs.oxid-esales.com/interfaces/erp/en/4.5>`_
 * OXID eShop Admin Tools 2.1: `Dokumentation <https://docs.oxid-esales.com/modules/admin-tools/de/2.1/>`_
@@ -248,10 +249,8 @@ Kompatible OXID Erweiterungen
 
 .. COMMENTED OUT - PROVISIONAL, does NOT render (not even in preview):
    Not released yet (2026-11-13). Uncomment and move into the list above once tagged:
-   - graphql-storefront-administration v5.0.0 (follow-up release, ETA end of November)
    - security-module 5.0 (blocked, not release-ready)
 
-   * OXAPI GraphQL Storefront Administration Modul 5.0: `Dokumentation [en] <https://docs.oxid-esales.com/interfaces/graphql/en/14.0/>`_
    * OXID eShop Security-Modul 5.0: `Dokumentation <https://docs.oxid-esales.com/modules/security/de/5.0/>`_
 
 Update
